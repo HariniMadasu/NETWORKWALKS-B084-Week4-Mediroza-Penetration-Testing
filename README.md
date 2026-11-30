@@ -279,13 +279,20 @@ The following activities were performed:
 
 **PDF password hash analysis**
 
+![M2 – PDF 1 Hash Analysis](evidence/M2/S11_M2_PDF1_hashcal.png)
+
+![M2 – PDF 3 Hash Analysis](evidence/M2/S12_M2_PDF2_hashcalc.png)
+
 ![M2 – PDF 3 Hash Analysis](evidence/M2/S13_PDF3_hashcalculator.png)
 
 **PDF password recovery**
 
+![M2 – PDF 3 Password Analysis](evidence/M2/S8_PDF1_passcrack.png)
+
+![M2 – PDF 3 Password Analysis](evidence/M2/S9_PDF2_passcrack.png)
+
 ![M2 – PDF 3 Password Analysis](evidence/M2/S10_PDF3_passcrack.png)
 
-**Evidence Note:** The screenshots included in this report show the password-hash analysis and password-recovery process for PDF 3 as a representative example.
 **Document extraction verification**
 
 ![M2 – Extraction Verification](evidence/M2/S15_M2_Extraction_Verification.png)
