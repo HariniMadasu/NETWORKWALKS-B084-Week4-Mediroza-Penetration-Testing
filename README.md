@@ -1,5 +1,5 @@
 
-# 🛡️ MEDIROZA TRAINING WEBSITE — PENETRATION TESTING REPORT
+# 🛡️ Penetration Testing Report – Mediroza Website
 
 ![Focus](https://img.shields.io/badge/Focus-Cybersecurity-blue)
 ![Assessment](https://img.shields.io/badge/Assessment-Web%20Application%20Security-red)
