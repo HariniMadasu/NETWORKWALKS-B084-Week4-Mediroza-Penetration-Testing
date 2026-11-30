@@ -654,7 +654,7 @@ All findings in this report relate to the authorised training exercise and suppl
 
 ---
 
-## Author
+## 👤 Author
 
 **Harini Madasu**  
 B.Tech — Mathematics and Computing  
