@@ -1,0 +1,30 @@
+========== patient_report_1_unlocked.pdf ==========
+Title:           Pathology Report - S. Dlamini
+Subject:         Full Blood Count
+Keywords:        pathology, fbc, patient report
+Author:          Mediroza Diagnostics Lab
+Creator:         Mediroza CMS 1.4.2
+Producer:        Mediroza Lab Reporting Module
+Custom Metadata: no
+<< /Author (Mediroza Diagnostics Lab) /Creator (Mediroza CMS 1.4.2) /Keywords (pathology, fbc, patient report) /Producer (Mediroza Lab Reporting Module) /Subject (Full Blood Count) /Title (Pathology Report - S. Dlamini) >>
+
+========== patient_report_2_unlocked.pdf ==========
+Title:           Pathology Report - P. Reddy
+Subject:         Lipid Profile
+Keywords:        pathology, lipids, patient report
+Author:          Mediroza Diagnostics Lab
+Creator:         Mediroza CMS 1.4.2
+Producer:        Mediroza Lab Reporting Module
+Custom Metadata: no
+<< /Author (Mediroza Diagnostics Lab) /Creator (Mediroza CMS 1.4.2) /Keywords (pathology, lipids, patient report) /Producer (Mediroza Lab Reporting Module) /Subject (Lipid Profile) /Title (Pathology Report - P. Reddy) >>
+
+========== patient_report_3_unlocked.pdf ==========
+Title:           Pathology Report - E. Thompson
+Subject:         Full Blood Count
+Keywords:        pathology, patient report
+Author:          j.malik
+Creator:         Mediroza CMS 1.4.2
+Producer:        Mediroza Lab Reporting Module
+Custom Metadata: yes
+<< /Author (j.malik) /Comments (DB backup moved to /old before site migration, do not delete) /Creator (Mediroza CMS 1.4.2) /Keywords (pathology, patient report) /Producer (Mediroza Lab Reporting Module) /Subject (Full Blood Count) /Title (Pathology Report - E. Thompson) >>
+
