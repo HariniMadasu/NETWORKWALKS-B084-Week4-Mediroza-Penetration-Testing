@@ -279,7 +279,7 @@ The following activities were performed:
 
 **PDF password hash analysis**
 
-![M2 – PDF 1 Hash Analysis](evidence/M2/S11_M2_PDF1_hashcal.png)
+![M2 – PDF 1 Hash Analysis](evidence/M2/S11_M2_PDF1_hashcalc.png)
 
 ![M2 – PDF 3 Hash Analysis](evidence/M2/S12_M2_PDF2_hashcalc.png)
 
