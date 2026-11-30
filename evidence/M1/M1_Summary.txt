@@ -1,0 +1,21 @@
+NETWORKWALKS WEEK 4
+MILESTONE 1 — INITIAL ACCESS
+
+Target: https://medirozahospital.com
+
+1. Reconnaissance
+2. Public homepage links
+3. robots.txt inspection
+4. Sitemap inspection
+5. security.txt inspection
+6. Authentication observations
+7. Public input handling observations
+
+Results:
+To be completed after reviewing the collected evidence.
+
+Restricted-area access:
+Not demonstrated in this evidence set.
+
+Notes:
+Only verified observations should be included.

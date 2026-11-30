@@ -1,0 +1,4 @@
+TARGET: https://medirozahospital.com
+SCOPE: Target domain only
+TEST TYPE: Black-box assessment
+RESTRICTIONS: No social engineering, denial of service, or out-of-scope testing
